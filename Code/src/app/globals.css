@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+:root {
+  /* Dark mode theme color tokens */
+  --background-h: 224;
+  --background-s: 71%;
+  --background-l: 4%;
+  --background: hsl(var(--background-h), var(--background-s), var(--background-l)); /* #030712 */
+
+  --surface-h: 222;
+  --surface-s: 47%;
+  --surface-l: 11%;
+  --surface: hsl(var(--surface-h), var(--surface-s), var(--surface-l)); /* #0f172a */
+  --surface-hover: hsl(var(--surface-h), var(--surface-s), 16%);
+  --surface-muted: hsl(var(--surface-h), var(--surface-s), 7%);
+  --surface-strong: hsl(var(--surface-h), var(--surface-s), 95%);
+
+  --border: rgba(255, 255, 255, 0.08);
+  --border-focus: rgba(99, 102, 241, 0.4);
+
+  --text: #f3f4f6; /* slate-100 */
+  --muted: #9ca3af; /* slate-400 */
+  --soft: #6b7280; /* slate-500 */
+
+  /* Modern neon/glow accent tones */
+  --accent: #6366f1; /* Indigo */
+  --accent-rgb: 99, 102, 241;
+  --accent-strong: #4f46e5;
+  --accent-soft: rgba(99, 102, 241, 0.15);
+  
+  --cyan-accent: #06b6d4; /* Teal/Cyan */
+  --purple-accent: #a855f7; /* Violet */
+
+  --success: #10b981; /* Emerald */
+  --warning: #f59e0b; /* Amber */
+  --danger: #ef4444; /* Rose */
+  
+  --glass-bg: rgba(15, 23, 42, 0.65);
+  --glass-border: rgba(255, 255, 255, 0.06);
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: var(--background);
+  background-image: 
+    radial-gradient(circle at 10% 20%, rgba(99, 102, 241, 0.12) 0%, transparent 40%),
+    radial-gradient(circle at 90% 80%, rgba(6, 182, 212, 0.08) 0%, transparent 40%),
+    radial-gradient(circle at 50% 50%, rgba(168, 85, 247, 0.06) 0%, transparent 50%);
+  background-attachment: fixed;
+  color: var(--text);
+  font-family: var(--font-plus-jakarta-sans), Inter, ui-sans-serif, system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: var(--accent-soft);
+  color: #ffffff;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 4px;
+  border: 2px solid var(--background);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
