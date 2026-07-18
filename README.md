@@ -1,4 +1,4 @@
-**Ai Teaching Assistance using Zaby**
+## Ai Teaching Assistance using Zaby
 
 A standalone Next.js starter for integrating Zaby agents with external-app discovery, runtime quota policies, short-lived runtime tokens, streamed AIUI chat, and speech-to-text.
 
